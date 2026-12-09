@@ -19,13 +19,13 @@
   },
   "license": "0BSD",
   "dependencies": {
-    "@fontsource-variable/archivo": "^5.3.0",
+    "@fontsource-variable/archivo": "^5.3.1",
     "bwip-js": "^4.11.4",
     "jspdf": "^4.2.1",
     "jszip": "^3.10.2",
     "papaparse": "^5.7.1",
     "qr-code-styling": "^1.9.2",
-    "zxing-wasm": "^3.1.7"
+    "zxing-wasm": "^3.1.8"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
